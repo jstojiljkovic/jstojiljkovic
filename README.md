@@ -45,8 +45,3 @@ Wanna get in touch? Send me an email: jstojiljkovic941@gmail.com
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jstojiljkovic&hide_border=true" height="165" />
-</div>
-
----
