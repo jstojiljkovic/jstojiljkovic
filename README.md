@@ -4,7 +4,7 @@
 
 **Building [Traceway](https://tracewayapp.com) · Observability that tells you what to fix first**
 
-I'm a software engineer who lives in the PHP and Go worlds: Symfony, Laravel, and the tooling around them. These days most of my energy goes into observability — making it easy to know what's happening in production and how to fix it.
+I'm a software engineer who lives in the PHP and Go worlds: Symfony, Laravel, and the tooling around them. These days most of my energy goes into observability, making it easy to know what's happening in production and how to fix it.
 
 I write about OpenTelemetry, PHP internals, system design, and whatever I'm currently taking apart.
 
@@ -30,10 +30,7 @@ Wanna get in touch? Send me an email: jstojiljkovic941@gmail.com
 ### Recent writing
 
 - [Why we built our own OpenTelemetry bundle for Symfony](https://medium.com/@jstojiljkovic941/why-we-built-our-own-opentelemetry-bundle-for-symfony-9d1a273c75aa)
-- [How to build an AI SRE agent [Part 1]](https://tracewayapp.com/blog/auto-fix-loop)
 - [SQLite vs DuckDB on the same $16 box: every cliff moved 100x](https://tracewayapp.com/blog/sqlite-vs-duckdb)
-- [The MCP server was the easy part](https://tracewayapp.com/blog/mcp-server)
-- [System Design: Building a world-class symbolicator](https://tracewayapp.com/blog/system-design-of-a-symbolicator)
 
 ### Some of the tech I've been enjoying lately
 
