@@ -31,6 +31,7 @@ Wanna get in touch? Send me an email: jstojiljkovic941@gmail.com
 
 - [Why we built our own OpenTelemetry bundle for Symfony](https://medium.com/@jstojiljkovic941/why-we-built-our-own-opentelemetry-bundle-for-symfony-9d1a273c75aa)
 - [SQLite vs DuckDB on the same $16 box: every cliff moved 100x](https://tracewayapp.com/blog/sqlite-vs-duckdb)
+- [I tried to break SQLite. The reads broke first.](https://tracewayapp.com/blog/break-sqlite-traceway)
 
 ### Some of the tech I've been enjoying lately
 
